@@ -6,6 +6,8 @@ Developing a temperature monitoring system using Raspberry Pi and Yocto. The sys
 
 **Motivation:** To design a versatile and scalable IoT solution for monitoring and controlling temperature in smart environments.
 
+![](diagram.png)
+
 # Target Build System
 **Yocto:** Selected for its modularity and robust support for custom Linux builds, enabling precise tailoring of the software stack.
 
