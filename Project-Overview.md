@@ -4,6 +4,12 @@ Developing a temperature monitoring system using Raspberry Pi and Yocto. The sys
 - Send data to a remote server for monitoring.
 - Illuminate an LED when the temperature exceeds a specific threshold.
 
+Yocto Linux Distribution Customization: configure and tailor a Yocto-based Linux image compatible with the Raspberry Pi hardware platform. Adapt the build to include essential integrated components such as a web server and sensor drivers, ensuring full support for the target application.
+
+Docker Containerization: package the web server into a Docker container running on the Yocto Linux platform. This lightweight container ensures streamlined deployment and broad compatibility. The Dockerfile should be designed to install all required dependencies during the build process.
+
+Web Server & Application Deployment: design and deploy both a web server and an application server within the Docker container. Implement core functionality to host a reverse proxy server that routes requests to a Flask-based application server, capable of serving both static and dynamic HTTP content.
+
 **Motivation:** To design a versatile and scalable IoT solution for monitoring and controlling temperature in smart environments.
 
 ![](diagram.png)
@@ -15,8 +21,8 @@ Developing a temperature monitoring system using Raspberry Pi and Yocto. The sys
 One Raspberry Pi board, a compatible temperature sensor (e.g., DS18B20), and an LED.
 
 # Open Source Projects Used
-- Yocto base platform packages.  
-- Django framework  
+- Yocto base platform packages: https://www.yoctoproject.org/ 
+- Django framework: https://www.djangoproject.com
 
 # Previously Discussed Content
 - Yocto lectures and code related to Assignment 6
