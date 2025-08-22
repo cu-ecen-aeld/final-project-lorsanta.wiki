@@ -31,7 +31,8 @@ One Raspberry Pi board, a compatible temperature sensor (e.g., DS18B20), and an 
 - Modification of some of the build scripts provided for Yocto for the assignments
 
 # New Content
-- Python Web Application development  
+- Python Web Application development
+- setup and installation of PostgreSQL
 
 # Shared Material
 Leveraging previously written simple device drivers as a reference but adapting them for the current project’s unique requirements.
